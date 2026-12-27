@@ -8,8 +8,13 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
 /build
 /captures
 .externalNativeBuild
 .cxx
-local.properties
+*.log
+*.jks
+*.keystore
